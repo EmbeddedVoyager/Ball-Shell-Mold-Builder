@@ -1,0 +1,17 @@
+Ball Shell Mold Builder
+Copyright (c) 2026 Ryan7777
+
+Licensed under the PolyForm Noncommercial License 1.0.0:
+https://polyformproject.org/licenses/noncommercial/1.0.0
+
+In addition to that license:
+
+1. You may charge a fellow hobbyist what it actually costs you to print a
+   mold for them (filament, power, shipping). No profit.
+
+2. If you share a changed version, take my name off of it and say that it
+   was changed. It is yours to support, not mine. The noncommercial terms
+   still apply to it.
+
+In plain English: use it, change it, share it, don't make money on it, and
+don't blame me.
