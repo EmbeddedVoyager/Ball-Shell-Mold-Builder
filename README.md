@@ -215,6 +215,3 @@ A. This script is being given away AS-IS. DO NOT ask me for print settings
    The major settings are there to tweak and test, and that's this whole
    fireworks hobby!
 
-Enjoy!
-
--Ryan7777
