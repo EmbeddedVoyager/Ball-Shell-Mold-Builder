@@ -166,21 +166,52 @@ both ledges and the seam lines first, that may be all it is.
 
 ASSEMBLE
 1. Make sure both rings are out, then dry fit. The lip slides in easily,
-   then snugs up at the end.
-2. Glue the lip (ABS dissolved in acetone, maybe conduit cement), push the
+   then snugs up at the end. Try the plug now too, so you know how it feels
+   when it locks.
+2. TIP: Fill the Bottom half BEFORE you join the halves. The fill hole is
+   small and any funnel that fits it is going to be a pain to deal with, so
+   this saves a lot of time. Use dry sand or kitty litter, tap it down and
+   stop just below the ledge the lip sits on. Then clean every bit of dust
+   off the lip and socket or the glue won't hold. Keep the Bottom sitting
+   level and bring the Top down onto it.
+3. Glue the lip (ABS dissolved in acetone, maybe conduit cement), push the
    halves fully together in one motion, let it cure.
    OR, using thin CA: join the halves dry FIRST, then wick it into the seam.
    Otherwise it will grab before you get them together. This may also be the
    easier way on the larger shells vs. fighting to get them closed.
    Printing in PLA or PETG? Use the CA. The ABS/acetone mix won't hold it.
-3. Fill through the hole with dry sand or kitty litter. Tilt and tap as you
-   go so it packs in behind the ribs. Tap it, top it off, and keep going
-   until it won't take any more. Shake it before you glue the plug. If you
-   hear anything move, it isn't full.
+4. Fill the rest through the hole. Tilt and tap as you go so it packs in
+   behind the ribs. Tap it, top it off, and keep going until it won't take
+   any more. Lock the plug in dry and shake it. If you hear anything move,
+   it isn't full.
    Big molds get heavy! Mix the litter half and half with perlite to cut the
    weight. Always pack it full. A partly filled mold won't roll right.
-4. Clean any dust off the plug hole with IPA and glue in the plug. Sand the
-   seam and plug flush.
+5. Glue in the plug. See THE PLUG below.
+6. Sand the seam and plug flush.
+
+THE PLUG
+The plug locks in with a twist. It has two lugs that drop through the slots
+in the fill hole. When you turn it, the lugs ride up under the inside of the
+shell and pull the plug down tight.
+
+1. Clean any dust and grit off the hole and the plug with IPA. If litter is
+   in the way of the lugs, scoop out just enough for the plug to turn.
+2. Put glue on the angled sides of the plug, not on the lugs. Line up the
+   lugs with the slots and drop it in.
+3. Turn it clockwise with a coin or screwdriver, about a fifth of a turn,
+   until it snugs up. Snug is enough, don't gorilla it.
+   Using thin CA? Lock the plug in dry FIRST, then wick it in around the
+   edge, same as the seam.
+
+Yes, glue it even though it locks. The lock is there to hold the plug in
+place while the glue dries. The glue is there so it can't work loose and
+make a mess later.
+
+Coin slot bother you, or making it hard to get the paper off the mold? Fill
+it with glue, wood filler or whatever you have and sand it smooth.
+
+Use the plug that came with that size mold. They look alike but they don't
+swap between sizes.
 
 WRAPPING UP
 I recommend dusting talc on your balls and then hand wrapping with a single
