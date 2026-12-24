@@ -174,7 +174,11 @@ ASSEMBLE
    easier way on the larger shells vs. fighting to get them closed.
    Printing in PLA or PETG? Use the CA. The ABS/acetone mix won't hold it.
 3. Fill through the hole with dry sand or kitty litter. Tilt and tap as you
-   go so it packs in behind the ribs.
+   go so it packs in behind the ribs. Tap it, top it off, and keep going
+   until it won't take any more. Shake it before you glue the plug. If you
+   hear anything move, it isn't full.
+   Big molds get heavy! Mix the litter half and half with perlite to cut the
+   weight. Always pack it full. A partly filled mold won't roll right.
 4. Clean any dust off the plug hole with IPA and glue in the plug. Sand the
    seam and plug flush.
 
@@ -214,4 +218,3 @@ A. This script is being given away AS-IS. DO NOT ask me for print settings
    to troubleshoot and no two slicers, printers or filaments are the same.
    The major settings are there to tweak and test, and that's this whole
    fireworks hobby!
-
